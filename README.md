@@ -1,5 +1,7 @@
 # Growth criteria for weighted reciprocal series
 
+The maintained edition is in [diophantine-approximation/weighted-reciprocal-growth](https://github.com/twinheterodox/diophantine-approximation/tree/main/weighted-reciprocal-growth). [Read the paper](https://github.com/twinheterodox/diophantine-approximation/blob/main/weighted-reciprocal-growth/output/pdf/weighted-reciprocal-growth.pdf) or open the collection for its source and verification files.
+
 **twinheterodox · Prepared with Codex · 13 November 2026**
 
 This repository contains two papers on irrationality criteria based on growth, without assumptions on prime factors of the sequence.
